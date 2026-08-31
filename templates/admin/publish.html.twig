@@ -1,0 +1,10 @@
+{% extends 'base.html.twig' %}
+{% block title %}Published articles{% endblock %}
+{% block body %}
+<div class="container mt-5">
+  <h2>Published articles</h2>
+  {% for message in app.flashes('success') %}
+    <div class="alert alert-success">{{ message }}</div>
+  {% endfor %}
+</div>
+{% endblock %}

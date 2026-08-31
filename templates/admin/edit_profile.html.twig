@@ -1,0 +1,15 @@
+{% extends 'base.html.twig' %}
+{% block title %}Edit profile{% endblock %}
+{% block body %}
+<div class="container mt-5">
+  <h2>Edit profile</h2>
+
+  {% for message in app.flashes('info') %}
+    <div class="alert alert-info">{{ message }}</div>
+  {% endfor %}
+
+  <a href="{{ path('app_change_image') }}" class="btn btn-outline-primary mt-3">
+    Change image
+  </a>
+</div>
+{% endblock %}
