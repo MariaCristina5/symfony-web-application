@@ -76,22 +76,6 @@ Once the containers are running, open:
 http://localhost
 ```
 
-## Project Structure
-
-```text
-├── assets/             # Frontend assets
-├── config/             # Symfony configuration
-├── docker/             # Docker configuration
-├── migrations/         # Doctrine database migrations
-├── public/             # Public application files
-├── src/                # Application source code
-├── templates/          # Twig templates
-├── .gitignore
-├── compose.yaml        # Docker Compose configuration
-├── composer.json       # PHP dependencies
-└── composer.lock
-```
-
 ## Database
 
 The application uses **MySQL 8** as its database and **Doctrine ORM** for database interaction.
